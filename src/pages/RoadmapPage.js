@@ -16,19 +16,25 @@ export function renderRoadmap(kelas) {
     <h1 class="roadmap-title">Roadmap Kelas ${kelas}</h1>
 
     <!-- TIMELINE -->
-    <div class="timeline-horizontal">
-      ${data.map((node, i) => `
-        <div class="node-wrapper">
+    <div class="timeline-wrapper">
 
-          <div class="node" onclick="openNode('${kelas}', '${node.id}')">
-            <div class="dot">${i + 1}</div>
+      <!-- GARIS UTAMA (CENTER DOT) -->
+      <div class="timeline-line"></div>
+
+      <div class="timeline-horizontal">
+        ${data.map((node, i) => `
+          <div class="node-wrapper">
+
+            <div class="node" onclick="openNode('${kelas}', '${node.id}')">
+              <div class="dot">${i + 1}</div>
+            </div>
+
+            <div class="label">${node.title}</div>
+
           </div>
+        `).join("")}
+      </div>
 
-          <div class="label">${node.title}</div>
-
-          ${i !== data.length - 1 ? `<div class="line"></div>` : ""}
-        </div>
-      `).join("")}
     </div>
 
     <!-- DETAIL -->
@@ -58,4 +64,3 @@ export function renderRoadmap(kelas) {
     `
   }
 }
-

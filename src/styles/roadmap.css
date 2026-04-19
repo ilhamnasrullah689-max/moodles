@@ -1,11 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville&display=swap');
 
+/* =========================
+   BASE
+========================= */
 body {
   font-family: 'Libre Baskerville', Georgia, serif;
   background: #fff;
   color: #242424;
   margin: 0;
-  line-height: 1.6;
 }
 
 /* =========================
@@ -24,7 +25,6 @@ body {
   font-size: 42px;
   margin-bottom: 30px;
   font-weight: 700;
-  letter-spacing: -0.5px;
 }
 
 /* =========================
@@ -42,11 +42,6 @@ body {
   border-radius: 50%;
   background: #ccc;
   cursor: pointer;
-  transition: 0.2s ease;
-}
-
-.nav-dot:hover {
-  background: #888;
 }
 
 .nav-dot.active {
@@ -54,28 +49,65 @@ body {
 }
 
 /* =========================
-   TIMELINE
+   TIMELINE WRAPPER
 ========================= */
-.timeline-horizontal {
+.timeline-wrapper {
+  position: relative;
+  height: 140px; /* baseline stabil */
   display: flex;
-  align-items: flex-start;
-  gap: 20px;
-  overflow-x: auto;
-  padding-bottom: 24px;
-  scroll-behavior: smooth;
+  align-items: center;
 }
 
 /* =========================
-   NODE WRAPPER (FIX UTAMA)
+   GARIS (TEPAT DI TENGAH DOT)
+========================= */
+.timeline-line {
+  position: absolute;
+
+  left: 40px;
+  right: 40px;
+
+  top: 50%; /* pusat wrapper */
+  transform: translateY(-50%);
+
+  height: 2px;
+  background: #e5e5e5;
+
+  z-index: 0;
+}
+
+/* =========================
+   TIMELINE ROW
+========================= */
+.timeline-horizontal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  height: 100%;
+
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   NODE WRAPPER
 ========================= */
 .node-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
-  min-width: 180px;
+
+  justify-content: center;
+  height: 100%;
+
+  min-width: 160px;
 }
 
-/* node clickable area */
+/* =========================
+   NODE
+========================= */
 .node {
   cursor: pointer;
   transition: transform 0.15s ease;
@@ -85,44 +117,42 @@ body {
   transform: scale(1.05);
 }
 
-/* circle number */
+/* =========================
+   DOT (CENTER POINT)
+========================= */
 .dot {
   width: 44px;
   height: 44px;
+
   border-radius: 50%;
   background: #000;
   color: #fff;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   font-size: 14px;
   font-weight: 600;
-  flex-shrink: 0;
-}
 
-/* connecting line */
-.line {
-  width: 70px;
-  height: 2px;
-  background: #e5e5e5;
-  margin: 20px 0 0;
+  position: relative;
+  z-index: 2; /* di atas garis */
 }
 
 /* =========================
-   LABEL (FIX STABIL)
+   LABEL
 ========================= */
 .label {
-  max-width: 160px;
-  font-size: 14px;
   margin-top: 10px;
+  font-size: 14px;
   text-align: center;
   color: #444;
-  line-height: 1.3;
-  word-wrap: break-word;
+
+  max-width: 140px;
 }
 
 /* =========================
-   DETAIL BOX
+   DETAIL
 ========================= */
 .detail-box {
   margin-top: 48px;
@@ -136,20 +166,17 @@ body {
 .detail-card h2 {
   font-size: 30px;
   margin-bottom: 18px;
-  letter-spacing: -0.3px;
 }
 
 /* =========================
-   TOPIK GRID
+   TOPIK
 ========================= */
 .grid-topik {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 12px;
 }
 
-/* pill item */
 .topik-item {
   padding: 8px 14px;
   border-radius: 999px;
@@ -157,17 +184,12 @@ body {
   font-size: 14px;
   display: flex;
   gap: 6px;
-  align-items: center;
-  transition: 0.2s ease;
 }
 
 .topik-item:hover {
   background: #ededed;
 }
 
-/* huruf A, B, C */
 .huruf {
   font-weight: 700;
-  color: #000;
 }
-
