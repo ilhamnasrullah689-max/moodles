@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #fff;
+  color: #202124;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 24px;
+  font-size: 14px;
+}
+
+.nav a {
+  margin-right: 16px;
+  text-decoration: none;
+  color: #444;
+}
+
+.nav .right {
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+
+.hero {
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* center vertical */
+  align-items: center;     /* center horizontal */
+  text-align: center;
+}
+
+/* 👉 spacing dibuat MEPEET di sini */
+.title {
+  font-size: 64px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.subtitle {
+  margin: 6px 0 12px 0; /* kecil banget jaraknya */
+  font-size: 16px;
+  color: #666;
+}
+
+.search {
+  margin-bottom: 12px;
+}
+
+.search input {
+  width: 420px;
+  padding: 12px 16px;
+  border-radius: 24px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 16px;
+}
+
+.search input:focus {
+  box-shadow: 0 1px 6px rgba(0,0,0,0.2);
+}
+
+/* tombol ala Google */
+.actions button {
+  margin: 4px;
+  padding: 8px 16px;
+  border: none;
+  background: #f1f3f4;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background: #e0e0e0;
+}
+
+.footer {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  padding: 16px;
+}
