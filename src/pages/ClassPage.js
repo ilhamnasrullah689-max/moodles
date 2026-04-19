@@ -8,9 +8,7 @@ export function renderClass(kelas) {
     <div class="class-page">
 
       <header class="class-header">
-        <button class="home-btn" onclick="location.hash='#home'">
-  HOME
-</button>
+        <button class="home-btn" onclick="location.hash='#home'">HOME</button>
         <h1>Kelas ${kelas}</h1>
       </header>
 

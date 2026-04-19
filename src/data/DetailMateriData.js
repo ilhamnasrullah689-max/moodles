@@ -4,66 +4,18 @@ export const DetailMateriData = {
   // KELAS 7
   // =========================
   7: [
+
     {
       tema: "Kehidupan Sosial dan Kondisi Lingkungan Sekitar",
       ringkasan: "Mempelajari hubungan manusia dengan lingkungan serta kondisi geografis Indonesia.",
       subtema: [
-        {
-          judul: "Mengenal Lokasi Tempat Tinggal",
-          narasi: `
-Lokasi tempat tinggal manusia sangat memengaruhi kehidupan sosial dan ekonomi. Setiap wilayah memiliki karakteristik geografis yang berbeda.
-
-Letak geografis menentukan akses pendidikan, ekonomi, transportasi, dan interaksi sosial. Oleh karena itu, pemahaman tentang lokasi tempat tinggal membantu kita memahami pola kehidupan masyarakat.
-          `
-        },
-        {
-          judul: "Konektivitas Antarruang",
-          narasi: `
-Konektivitas antarruang adalah hubungan antarwilayah yang terjadi karena kebutuhan manusia.
-
-Hubungan ini mencakup perpindahan barang, jasa, manusia, dan informasi yang mendukung perkembangan ekonomi dan sosial.
-          `
-        },
-        {
-          judul: "Perubahan Iklim",
-          narasi: `
-Perubahan iklim adalah perubahan jangka panjang suhu dan pola cuaca bumi.
-
-Penyebabnya adalah aktivitas manusia seperti industri dan deforestasi, yang berdampak pada kehidupan global.
-          `
-        },
-        {
-          judul: "Potensi Bencana Alam di Indonesia",
-          narasi: `
-Indonesia berada di wilayah rawan bencana seperti gempa, tsunami, dan letusan gunung api.
-
-Pemahaman ini penting untuk mitigasi dan kesiapsiagaan masyarakat.
-          `
-        },
-        {
-          judul: "Kegiatan Ekonomi",
-          narasi: `
-Kegiatan ekonomi terdiri dari produksi, distribusi, dan konsumsi.
-
-Semua kegiatan ini bertujuan untuk memenuhi kebutuhan manusia.
-          `
-        },
-        {
-          judul: "Interaksi Sosial",
-          narasi: `
-Interaksi sosial adalah hubungan timbal balik antar manusia.
-
-Interaksi ini membentuk struktur dan kehidupan masyarakat.
-          `
-        },
-        {
-          judul: "Konsep Dasar Ilmu Sejarah",
-          narasi: `
-Sejarah adalah ilmu yang mempelajari peristiwa masa lalu.
-
-Dengan sejarah, manusia belajar dari pengalaman untuk masa depan.
-          `
-        }
+        { judul: "Mengenal Lokasi Tempat Tinggal", narasi: "Lokasi tempat tinggal memengaruhi kehidupan sosial dan ekonomi masyarakat." },
+        { judul: "Konektivitas Antarruang", narasi: "Hubungan antarwilayah terjadi karena kebutuhan manusia." },
+        { judul: "Perubahan Iklim", narasi: "Perubahan iklim berdampak pada kehidupan manusia." },
+        { judul: "Potensi Bencana Alam di Indonesia", narasi: "Indonesia rawan bencana alam karena kondisi geografis." },
+        { judul: "Kegiatan Ekonomi", narasi: "Kegiatan ekonomi meliputi produksi, distribusi, dan konsumsi." },
+        { judul: "Interaksi Sosial", narasi: "Interaksi sosial membentuk kehidupan masyarakat." },
+        { judul: "Konsep Dasar Ilmu Sejarah", narasi: "Sejarah mempelajari peristiwa masa lalu." }
       ]
     },
 
@@ -71,64 +23,35 @@ Dengan sejarah, manusia belajar dari pengalaman untuk masa depan.
       tema: "Keberagaman Lingkungan Sekitar",
       ringkasan: "Memahami keragaman lingkungan dan pelestariannya.",
       subtema: [
-        {
-          judul: "Berkenalan dengan Lingkungan Sekitar",
-          narasi: `
-Lingkungan terdiri dari unsur alam dan sosial yang saling berhubungan.
+        { judul: "Berkenalan dengan Lingkungan Sekitar", narasi: "Lingkungan terdiri dari unsur alam dan sosial." },
+        { judul: "Pembiasaan Diri untuk Melestarikan Lingkungan", narasi: "Pelestarian lingkungan dimulai dari kebiasaan kecil." },
+        { judul: "Pembiasaan Diri dalam Kebutuhan", narasi: "Kebutuhan manusia harus dipenuhi secara bijak." }
+      ]
+    },
 
-Manusia hidup bergantung pada lingkungan sehingga harus menjaganya.
-          `
-        },
-        {
-          judul: "Pembiasaan Diri untuk Melestarikan Lingkungan",
-          narasi: `
-Pelestarian lingkungan dilakukan dengan kebiasaan sederhana seperti tidak membuang sampah sembarangan.
+    {
+      tema: "Potensi Ekonomi Lingkungan",
+      ringkasan: "Memahami potensi ekonomi berbasis lingkungan.",
+      subtema: [
+        { judul: "Pemanfaatan dan Pelestarian SDA", narasi: "Sumber daya alam harus dimanfaatkan secara bijak." },
+        { judul: "Potensi Indonesia menjadi Negara Maju", narasi: "Indonesia memiliki potensi menjadi negara maju." },
+        { judul: "Toponimi", narasi: "Toponimi mempelajari penamaan wilayah." },
+        { judul: "Ekonomi di Lingkungan Sekitar", narasi: "Lingkungan memengaruhi kegiatan ekonomi." },
+        { judul: "Interaksi Sosial", narasi: "Interaksi sosial memengaruhi kegiatan ekonomi." }
+      ]
+    },
 
-Hal ini penting untuk keberlanjutan kehidupan.
-          `
-        },
-        {
-          judul: "Pembiasaan Diri dalam Kebutuhan",
-          narasi: `
-Kebutuhan manusia harus dipenuhi secara bijak agar tidak merusak alam.
-
-Penggunaan sumber daya harus efisien.
-          `
-        },
-        {
-          judul: "Keanekaragaman Ekosistem",
-          narasi: `
-Ekosistem adalah hubungan makhluk hidup dengan lingkungannya.
-
-Keanekaragaman ekosistem menjaga keseimbangan alam.
-          `
-        },
-        {
-          judul: "Interaksi Manusia dan Lingkungan",
-          narasi: `
-Manusia dan lingkungan saling memengaruhi satu sama lain.
-
-Perilaku manusia menentukan kondisi lingkungan.
-          `
-        },
-        {
-          judul: "Masalah Lingkungan Hidup",
-          narasi: `
-Masalah lingkungan seperti polusi dan deforestasi semakin meningkat.
-
-Diperlukan kesadaran bersama untuk mengatasinya.
-          `
-        },
-        {
-          judul: "Solusi Pelestarian Lingkungan",
-          narasi: `
-Pelestarian lingkungan dilakukan melalui pendidikan dan aksi nyata masyarakat.
-
-Kerja sama sangat penting dalam menjaga bumi.
-          `
-        }
+    {
+      tema: "Pemberdayaan Masyarakat",
+      ringkasan: "Pemberdayaan masyarakat dalam kehidupan sosial.",
+      subtema: [
+        { judul: "Keragaman Sosial Budaya di Masyarakat", narasi: "Indonesia memiliki keragaman sosial budaya." },
+        { judul: "Permasalahan Kehidupan Sosial Budaya", narasi: "Permasalahan sosial muncul karena perubahan masyarakat." },
+        { judul: "Pemberdayaan Masyarakat", narasi: "Pemberdayaan meningkatkan kesejahteraan masyarakat." },
+        { judul: "Peranan Komunitas dalam Kehidupan Masyarakat", narasi: "Komunitas berperan dalam pembangunan sosial." }
       ]
     }
+
   ],
 
 
@@ -136,68 +59,52 @@ Kerja sama sangat penting dalam menjaga bumi.
   // KELAS 8
   // =========================
   8: [
+
     {
       tema: "Kondisi Geografis dan Masyarakat Indonesia",
-      ringkasan: "Hubungan geografi dengan kehidupan sosial dan ekonomi.",
+      ringkasan: "Hubungan geografi dengan kehidupan sosial ekonomi.",
       subtema: [
-        {
-          judul: "Kondisi Geografis Indonesia Memengaruhi SDA",
-          narasi: `
-Letak geografis Indonesia memengaruhi jenis sumber daya alam di setiap wilayah.
+        { judul: "Kondisi Geografis Indonesia Memengaruhi SDA", narasi: "Geografi memengaruhi SDA." },
+        { judul: "Kondisi Geografis Memengaruhi Sosial Budaya", narasi: "Geografi memengaruhi budaya." },
+        { judul: "Meningkatkan Kualitas SDM", narasi: "SDM penting dalam pembangunan." },
+        { judul: "Pengaruh Wilayah dan Konektivitas", narasi: "Konektivitas mempercepat perkembangan." },
+        { judul: "Pengaruh Geografis terhadap Harga Barang", narasi: "Geografi memengaruhi harga barang." },
+        { judul: "Manusia, Ruang, dan Waktu", narasi: "Aktivitas manusia terjadi dalam ruang dan waktu." }
+      ]
+    },
 
-Wilayah berbeda menghasilkan potensi ekonomi yang berbeda.
-          `
-        },
-        {
-          judul: "Kondisi Geografis Memengaruhi Sosial Budaya",
-          narasi: `
-Perbedaan wilayah membentuk perbedaan budaya masyarakat.
+    {
+      tema: "Ragam Aktivitas Manusia",
+      ringkasan: "Berbagai aktivitas manusia.",
+      subtema: [
+        { judul: "Adaptasi terhadap Perubahan Iklim", narasi: "Manusia beradaptasi terhadap perubahan iklim." },
+        { judul: "Aktivitas pada Lembaga Keuangan", narasi: "Lembaga keuangan membantu ekonomi." },
+        { judul: "Nilai dan Norma Sosial", narasi: "Nilai dan norma mengatur masyarakat." },
+        { judul: "Toponimi Wilayah", narasi: "Toponimi mempelajari penamaan wilayah." }
+      ]
+    },
 
-Hal ini menciptakan keberagaman sosial di Indonesia.
-          `
-        },
-        {
-          judul: "Meningkatkan Kualitas SDM",
-          narasi: `
-SDM yang berkualitas penting untuk pembangunan.
+    {
+      tema: "Perubahan dan Keberlanjutan",
+      ringkasan: "Perubahan sosial dan keberlanjutan.",
+      subtema: [
+        { judul: "Mitigasi Bencana", narasi: "Mitigasi mengurangi risiko bencana." },
+        { judul: "Lembaga Sosial", narasi: "Lembaga sosial mengatur masyarakat." },
+        { judul: "Keberlanjutan Kehidupan", narasi: "Keberlanjutan bergantung pada lingkungan." }
+      ]
+    },
 
-Pendidikan dan pelatihan menjadi kunci utama.
-          `
-        },
-        {
-          judul: "Pengaruh Wilayah dan Konektivitas",
-          narasi: `
-Konektivitas antarwilayah mempercepat pertumbuhan ekonomi.
-
-Wilayah yang terhubung lebih cepat berkembang.
-          `
-        },
-        {
-          judul: "Pengaruh Geografis terhadap Harga Barang",
-          narasi: `
-Letak geografis memengaruhi harga barang di pasar.
-
-Semakin jauh distribusi, semakin mahal harga.
-          `
-        },
-        {
-          judul: "Manusia, Ruang, dan Waktu",
-          narasi: `
-Aktivitas manusia selalu terjadi dalam ruang dan waktu.
-
-Perubahan terjadi seiring perkembangan zaman.
-          `
-        },
-        {
-          judul: "Dinamika Wilayah Indonesia",
-          narasi: `
-Wilayah Indonesia terus berkembang secara dinamis.
-
-Perubahan dipengaruhi oleh manusia dan alam.
-          `
-        }
+    {
+      tema: "Perdagangan Antarwilayah",
+      ringkasan: "Perdagangan antarwilayah Indonesia.",
+      subtema: [
+        { judul: "Aktivitas Perdagangan Antarwilayah", narasi: "Perdagangan antarwilayah meningkatkan ekonomi." },
+        { judul: "Sejarah Perdagangan", narasi: "Perdagangan sudah terjadi sejak dulu." },
+        { judul: "Potensi Ekonomi Maritim dan Agrikultur", narasi: "Indonesia memiliki potensi besar." },
+        { judul: "Integrasi Sosial", narasi: "Integrasi sosial menjaga persatuan." }
       ]
     }
+
   ],
 
 
@@ -205,68 +112,48 @@ Perubahan dipengaruhi oleh manusia dan alam.
   // KELAS 9
   // =========================
   9: [
+
     {
       tema: "Manusia dan Perubahan",
-      ringkasan: "Perubahan sosial akibat globalisasi dan modernisasi.",
+      ringkasan: "Perubahan sosial masyarakat.",
       subtema: [
-        {
-          judul: "Perubahan Sosial",
-          narasi: `
-Perubahan sosial adalah perubahan struktur masyarakat.
+        { judul: "Perubahan Sosial", narasi: "Perubahan sosial terjadi dalam masyarakat." },
+        { judul: "Modernisasi Masyarakat", narasi: "Modernisasi mengubah gaya hidup." },
+        { judul: "Globalisasi", narasi: "Globalisasi menghubungkan dunia." },
+        { judul: "Kearifan Lokal", narasi: "Kearifan lokal harus dilestarikan." }
+      ]
+    },
 
-Perubahan terjadi karena teknologi dan budaya.
-          `
-        },
-        {
-          judul: "Modernisasi Masyarakat",
-          narasi: `
-Modernisasi adalah perubahan dari tradisional ke modern.
+    {
+      tema: "Perkembangan Ekonomi Digital",
+      ringkasan: "Ekonomi berbasis teknologi.",
+      subtema: [
+        { judul: "Uang dan Lembaga Keuangan", narasi: "Uang sebagai alat transaksi." },
+        { judul: "Interaksi Abad 21", narasi: "Interaksi berubah karena teknologi." },
+        { judul: "Transaksi Digital", narasi: "Transaksi dilakukan secara digital." }
+      ]
+    },
 
-Proses ini mengubah gaya hidup masyarakat.
-          `
-        },
-        {
-          judul: "Globalisasi",
-          narasi: `
-Globalisasi menghubungkan dunia tanpa batas.
+    {
+      tema: "Tantangan Pembangunan Indonesia",
+      ringkasan: "Tantangan pembangunan nasional.",
+      subtema: [
+        { judul: "Pembangunan dari Masa ke Masa", narasi: "Pembangunan terus berkembang." },
+        { judul: "Tolok Ukur Kemajuan", narasi: "Kemajuan diukur dengan indikator." },
+        { judul: "Potensi dan Tantangan Negara Maju", narasi: "Indonesia menuju negara maju." }
+      ]
+    },
 
-Dampaknya besar pada ekonomi dan budaya.
-          `
-        },
-        {
-          judul: "Kearifan Lokal",
-          narasi: `
-Kearifan lokal adalah budaya asli masyarakat.
-
-Harus dilestarikan agar tidak hilang.
-          `
-        },
-        {
-          judul: "Dampak Globalisasi",
-          narasi: `
-Globalisasi membawa dampak positif dan negatif.
-
-Perlu keseimbangan dalam menyikapinya.
-          `
-        },
-        {
-          judul: "Budaya Lokal",
-          narasi: `
-Budaya lokal adalah identitas suatu daerah.
-
-Menjadi bagian penting dari bangsa.
-          `
-        },
-        {
-          judul: "Identitas Nasional",
-          narasi: `
-Identitas nasional adalah jati diri bangsa.
-
-Mencakup bahasa, budaya, dan sejarah.
-          `
-        }
+    {
+      tema: "Kerja Sama Dunia",
+      ringkasan: "Kerja sama internasional.",
+      subtema: [
+        { judul: "Kerja Sama Internasional", narasi: "Kerja sama antarnegara." },
+        { judul: "Peran Indonesia di Dunia Global", narasi: "Indonesia berperan global." },
+        { judul: "Dampak Globalisasi", narasi: "Globalisasi berdampak luas." }
       ]
     }
+
   ]
 
 }
